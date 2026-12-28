@@ -1,0 +1,27 @@
+# Deny by default. Review each new file explicitly.
+*
+!/src/
+!/.gitignore
+!/README.md
+!/LICENSE
+!/admission_test.cpp
+!/area.cpp
+!/cone_test.cpp
+!/grimoire.cpp
+!/lift.cpp
+!/pace.cpp
+!/rc_test.cpp
+!/retry_test.cpp
+!/selection.cpp
+!/src/admission.hpp
+!/src/area.hpp
+!/src/cone.hpp
+!/src/evidence.hpp
+!/src/glass.hpp
+!/src/grimoire.hpp
+!/src/input.hpp
+!/src/lift.hpp
+!/src/pace.hpp
+!/src/retry.hpp
+!/src/selection.hpp
+!/src/shop_copy.hpp
