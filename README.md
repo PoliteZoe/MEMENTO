@@ -19,21 +19,6 @@ Earlier private builds have been tested in single-player gameplay with the phone
 
 The FUROR head particles are experimental. OLEUM is a reserved, unavailable slot. Affinity and more advanced horror encounters are roadmap ideas.
 
-## Inspect and test the code
-
-Start with [wheel selection](src/selection.hpp), [purchases and charges](src/grimoire.hpp) and [shop feedback](src/shop_copy.hpp). Each top-level C++ file is a standalone test with its own entry point. Assertions must stay enabled. Use a C++17 compiler and standard library. The tests do not require a game, SDK or user profile.
-
-Example in PowerShell with Zig 0.14.1 on PATH, from this directory. The executable is written outside the source tree.
-
-~~~powershell
-$out = Join-Path ([IO.Path]::GetTempPath()) ("memento-" + [guid]::NewGuid().ToString("N") + ".exe")
-zig c++ -std=c++17 -UNDEBUG rc_test.cpp -o $out
-if ($LASTEXITCODE) { throw "Compilation failed" }
-& $out
-if ($LASTEXITCODE) { throw "Test failed" }
-~~~
-
-The example checks purchase confirmation and stock using a simulated wallet. It cannot verify the phone UI, gameplay performance, engine cleanup or rendering.
 
 ## Integration and distribution
 
